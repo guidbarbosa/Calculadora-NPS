@@ -1,8 +1,6 @@
 * {
   box-sizing: border-box;
 }
-
-
  
 body {
   font-family: Roboto, sans-serif;
@@ -20,8 +18,6 @@ body {
   min-height: 100vh;
   position: relative;
 }
-
-  
 
 
 .container {
@@ -103,21 +99,6 @@ body::after {
   opacity: 0.9;
 }
 
-/* body::before {
-  top: 50px;
-  left: 80px;
-  width: 600px;
-  height: 150px;
-  background-image: url('./Movida template.png');
-}
-
-body::after {
-  bottom: 20px;
-  right: 0px;
-  width: 600px;
-  height: 250px;
-  background-image: url('./Imagem3.png');
-} */
 
 /* Telas muito grandes (monitores ultrawide, 2K, 4K) */
 @media (min-width: 1600px) {
@@ -140,35 +121,39 @@ body::after {
 /* Responsivo para tablets e celulares */
 @media (max-width: 768px) {
   body {
-    font-size: 20px;
-    padding: 20px;
+    font-size: 16px;
+    padding: 10px;
   }
 
   .container {
-    padding: 30px;
+    padding: 10px;
     min-height: auto;
   }
 
   h2 {
-    font-size: 50px;
+    font-size: 20px;
   }
 
   label {
-    font-size: 28px;
+    font-size: 16px;
   }
 
   input[type="number"] {
-    font-size: 28px;
+    font-size: 16px;
     padding: 10px;
   }
 
   button {
-    font-size: 36px;
-    padding: 15px;
+    font-size: 18px;
+    padding: 10px;
   }
 
   .result {
-    font-size: 36px;
+    font-size: 20px;
+  }
+
+  .result span{
+    font-size: 20px;
   }
 
   body::before,
