@@ -7,7 +7,7 @@
 body {
   font-family: Roboto, sans-serif;
   font-size: 30px;
-  background-image: url(/src/image/Capa_movida.png);
+  background-image: url(Capa_movida.png);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
